@@ -1,0 +1,17 @@
+{
+  "kpis": {
+    "revenue": 752216.0,
+    "profit": 201293.0,
+    "orders": 2303,
+    "units": 7177,
+    "margin": 26.76,
+    "aov": 326.62
+  },
+  "audit": {
+    "raw_rows": 3696,
+    "duplicate_line_ids_removed": 18,
+    "missing_region_retained": 12,
+    "cancelled_lines_excluded": 158,
+    "completed_lines": 3520
+  }
+}
